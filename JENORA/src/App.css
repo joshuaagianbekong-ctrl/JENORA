@@ -246,12 +246,15 @@ body {
 }
 
 .form-error {
-  display: block;
-  color: #dc3545;
-  font-size: 0.875rem;
-  margin-top: 0.25rem;
+    display: block;
+    color: red;
+    font-size: 0.85rem;
+    margin-top: 4px;
 }
 
+.form-input.input-error {
+    border: 1px solid red;
+}
 .error-message {
   background-color: #f8d7da;
   color: #721c24;
